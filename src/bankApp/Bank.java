@@ -5,6 +5,7 @@ import java.util.List;
 
 public class Bank {
 
+    private static int nextAccountNumber = 100000001;
     private String name;
     private List<Account> accounts;
 
@@ -14,7 +15,8 @@ public class Bank {
     }
 
     public Account registerAccount(String firstName, String lastName, String pin) {
-        Account account = new Account(firstName, lastName, pin);
+        String accountNumber = String.valueOf(nextAccountNumber++);
+        Account account = new Account(accountNumber, firstName, lastName, pin);
         accounts.add(account);
         return account;
     }

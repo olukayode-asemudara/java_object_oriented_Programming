@@ -2,21 +2,21 @@ package bankApp;
 
 public class Account {
 
-    private static int nextAccountNumber = 100000001;
+//    private static int nextAccountNumber = 100000001;
     private double balance;
     private String name;
     private String pin;
     private String accountNumber;
 
-    public Account(String firstName, String lastName, String pin) {
+    public Account(String accountNumber, String firstName, String lastName, String pin) {
         this.name = firstName + " " + lastName;
         this.pin = pin;
-        this.accountNumber = generateAccountNumber();
+        this.accountNumber = accountNumber;
     }
 
-    public String generateAccountNumber() {
-        return String.valueOf(nextAccountNumber++);
-    }
+//    public String generateAccountNumber() {
+//        return String.valueOf(nextAccountNumber++);
+//    }
 
     public String getAccountNumber() {
         return accountNumber;

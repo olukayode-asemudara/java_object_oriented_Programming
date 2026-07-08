@@ -11,7 +11,7 @@ public class AccountTest {
 
     @BeforeEach
     public void setup() {
-        account = new Account("Olukayode", "Asemudara", "1234");
+        account = new Account("100000001","Olukayode", "Asemudara", "1234");
     }
 
     @Test
